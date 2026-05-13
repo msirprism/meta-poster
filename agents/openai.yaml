@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta Poster"
+  short_description: "Manage Meta publishing for FB and IG."
+  default_prompt: "Use $meta-poster to configure Meta credentials, inspect Facebook Pages and linked Instagram accounts, and publish posts, images, videos, reels, and stories safely."
